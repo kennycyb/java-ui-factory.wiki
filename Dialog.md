@@ -1,4 +1,4 @@
-# Using JOptionDialog
+# Using JOptionPane
 
 ```java
 final MyPanel panel = SwingFactory.create(MyPanel.class);
